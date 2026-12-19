@@ -1,0 +1,41 @@
+name: VexomExtras
+version: 1.0.0
+main: com.vexomsmp.vexomextras.VexomExtrasPlugin
+api-version: '1.20'
+author: VexmSMP
+description: VexomSMP extras - NoElytraZone (WorldGuard region elytra block) and MediaKitKey (right-click kit key).
+
+softdepend: [WorldGuard, VexomCrates]
+
+commands:
+  vexomextras:
+    description: Reload VexomExtras' config.
+    usage: /vexomextras reload
+    aliases: [vextras]
+    permission: vexomextras.admin
+  noelytrazone:
+    description: Reload the config (same as /vexomextras reload).
+    usage: /noelytrazone reload
+    permission: noelytrazone.admin
+  mediakitkey:
+    description: Manage the Media Kit key.
+    usage: /mediakitkey <give|setcontents|reload>
+    aliases: [mkk]
+    permission: mediakitkey.admin
+
+permissions:
+  vexomextras.admin:
+    description: Reload VexomExtras.
+    default: op
+  noelytrazone.admin:
+    description: Reload the plugin's config.
+    default: op
+  noelytrazone.bypass:
+    description: Allowed to glide even inside the no-elytra region.
+    default: op
+  mediakitkey.admin:
+    description: Give out media kit keys and set their contents.
+    default: op
+  mediakitkey.bypasscooldown:
+    description: Ignore the media kit key cooldown.
+    default: op

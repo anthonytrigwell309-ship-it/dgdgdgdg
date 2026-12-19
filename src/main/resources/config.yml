@@ -1,0 +1,38 @@
+# ============================================================
+#  NoElytraZone - disables elytra gliding inside a WorldGuard region
+# ============================================================
+no-elytra-zone:
+  # Must exactly match an existing WorldGuard region ID.
+  region-name: "spawn"
+  messages:
+    blocked: "&cElytra is disabled here!"
+  # Minimum seconds between repeated "blocked" messages to the same player.
+  message-cooldown-seconds: 3
+
+# ============================================================
+#  MediaKitKey - right-click key that gives the Media Kit
+# ============================================================
+media-kit-key:
+  key:
+    material: TRIPWIRE_HOOK
+    name: "&d&lMedia Kit Key"
+    lore:
+      - "&7Right-click to claim the"
+      - "&7Media Kit!"
+      - ""
+      - "&eCooldown: 1 hour"
+
+  # Minutes a player must wait between claims.
+  cooldown-minutes: 60
+
+  # Commands run on redeem. %player% = their name.
+  commands-on-claim:
+    - "mediakit %player%"
+
+  # "console" (recommended) or "player".
+  run-commands-as: console
+
+  messages:
+    claimed: "&aYou claimed the &dMedia Kit&a!"
+    cooldown: "&cYou can use this key again in &f%time%&c."
+    no-contents: "&cThe media kit has no items set yet. Ask an admin to run /mediakitkey setcontents."
